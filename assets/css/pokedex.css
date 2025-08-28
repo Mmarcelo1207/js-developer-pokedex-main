@@ -1,0 +1,208 @@
+.pokemons {
+  display: grid;
+  grid-template-columns: 1fr;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.normal { background-color: #a6a877; }
+.grass { background-color: #77c850; }
+.fire { background-color: #ee7f30; }
+.water { background-color: #678fee; }
+.electric { background-color: #f7cf2e; }
+.ice { background-color: #98d5d7; }
+.ground { background-color: #dfbf69; }
+.flying { background-color: #a98ff0; }
+.poison { background-color: #a040a0; }
+.fighting { background-color: #bf3029; }
+.psychic { background-color: #f65687; }
+.dark { background-color: #725847; }
+.rock { background-color: #b8a137; }
+.bug { background-color: #a8b720; }
+.ghost { background-color: #6e5896; }
+.steel { background-color: #b9b7cf; }
+.dragon { background-color: #6f38f6; }
+.fairy { background-color: #f9aec7; }
+
+.pokemon {
+  display: flex;
+  flex-direction: column;
+  margin: .5rem;
+  padding: 1rem;
+  border-radius: 1rem;
+  cursor: pointer;
+  transition: transform .15s ease;
+}
+.pokemon:hover { transform: translateY(-2px); }
+
+.pokemon .number {
+  color: #000;
+  opacity: .3;
+  text-align: right;
+  font-size: .625rem;
+}
+
+.pokemon .name {
+  text-transform: capitalize;
+  color: #fff;
+  margin-bottom: .25rem;
+}
+
+.pokemon .detail {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.pokemon .detail .types {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.pokemon .detail .types .type {
+  color: #fff;
+  padding: .25rem .5rem;
+  margin: .25rem 0;
+  font-size: .625rem;
+  border-radius: 1rem;
+  filter: brightness(1.1);
+  text-align: center;
+  text-transform: capitalize;
+}
+
+.pokemon .detail img {
+  max-width: 100%;
+  height: 70px;
+}
+
+.pagination {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  padding: 1rem;
+}
+
+.pagination button {
+  padding: .25rem .5rem;
+  margin: .25rem 0;
+  font-size: .625rem;
+  color: #fff;
+  background-color: #6c79db;
+  border: none;
+  border-radius: 1rem;
+}
+
+
+@media screen and (min-width: 380px) {
+  .pokemons { grid-template-columns: 1fr 1fr; }
+}
+@media screen and (min-width: 576px) {
+  .pokemons { grid-template-columns: 1fr 1fr 1fr; }
+}
+@media screen and (min-width: 992px) {
+  .pokemons { grid-template-columns: 1fr 1fr 1fr 1fr; }
+}
+
+
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 1000;
+  inset: 0;
+  background-color: rgba(0,0,0,0.6);
+  padding: 2rem 1rem;
+}
+.modal-content {
+  background: #ffffff;
+  border-radius: 1rem;
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 0;             
+  position: relative;
+  overflow: hidden;       
+}
+.close {
+  position: absolute;
+  top: .5rem;
+  right: .75rem;
+  font-size: 2rem;
+  line-height: 1;
+  color: #fff;
+  cursor: pointer;
+  z-index: 5;
+}
+
+
+.modal-card {
+  padding: 1.25rem 1.25rem 1.5rem;
+  color: #fff;
+}
+.modal-card h2 {
+  margin: 0 0 .5rem;
+  text-transform: capitalize;
+}
+.modal-card h2 span {
+  opacity: .85;
+  font-weight: 300;
+  margin-left: .25rem;
+}
+.modal-card img {
+  width: 160px;
+  height: auto;
+  display: block;
+  margin: .5rem auto 0;
+}
+.modal-card .types {
+  display: flex;
+  justify-content: center;
+  gap: .5rem;
+  margin-top: .75rem;
+}
+.modal-card .type {
+  padding: .35rem .75rem;
+  border-radius: 999px;
+  font-size: .8rem;
+}
+
+
+.modal-card h2,
+.modal-card .type { text-shadow: 0 1px 2px rgba(0,0,0,.25); }
+
+
+.modal-card h2 {
+    text-transform: capitalize;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.modal-card img {
+    display: block;
+    margin: 0 auto 15px;
+    max-width: 200px;
+}
+
+.modal-card .info {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.modal-card .types {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.modal-card .stats {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.modal-card .stats li {
+    margin: 5px 0;
+    font-size: 14px;
+}
